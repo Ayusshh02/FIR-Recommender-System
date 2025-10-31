@@ -1,0 +1,20 @@
+# Core Django and Web Framework
+Django==5.2.4
+
+# Essential ML and Data Processing
+pandas>=2.0.0
+numpy>=1.24.0
+scikit-learn>=1.3.0
+joblib>=1.3.0
+
+# Hybrid Model Core Dependencies
+sentence-transformers>=2.2.0
+scipy>=1.10.0
+
+# Visualization and Monitoring
+matplotlib>=3.7.0
+seaborn>=0.12.0
+
+# Optional Enhancements (install separately if needed)
+# plotly>=5.0.0  # For interactive dashboards
+# faiss-cpu>=1.7.0  # For faster similarity search

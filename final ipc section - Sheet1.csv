@@ -1,0 +1,441 @@
+IPC Code,Crime Description
+IPC_121A,Conspiracy to commit offences punishable by death.
+IPC_122,Being a member of a gang or society.
+IPC_123,Punishment for waging war against the Government of India.
+IPC_124,Punishment for sedition.
+IPC_124A,Punishment for promoting enmity between different groups.
+IPC_125,Punishment for waging war against any foreign state.
+IPC_126,Punishment for conspiracy to commit offences against the state.
+IPC_127,Punishment for abetment of mutiny.
+IPC_128,Punishment for harbouring deserters.
+IPC_129,Punishment for concealing design to commit mutiny.
+IPC_130,Punishment for assisting mutiny.
+IPC_131,Punishment for assassination or attempt to assassinate the President Governor or public servant.
+IPC_132,Punishment for acts of terrorism against the Government.
+IPC_133,Punishment for inciting disaffection against the Government.
+IPC_134,Punishment for waging war against the state.
+IPC_135,Punishment for recruiting persons for waging war.
+IPC_136,Punishment for sedition.
+IPC_137,Punishment for attempting to excite hatred or contempt towards the Government.
+IPC_138,Punishment for promoting enmity between different groups.
+IPC_140,Punishment for public nuisance.
+IPC_145,Assaulting public servant.
+IPC_146,Punishment for rioting.
+IPC_147,Punishment for rioting.
+IPC_148,Punishment for rioting armed with deadly weapon.
+IPC_149,Every member of unlawful assembly guilty of offence committed in prosecution of common object.
+IPC_150,Punishment for obstruction to public servant in discharge of public functions.
+IPC_151,Punishment for being a member of unlawful assembly.
+IPC_152,Punishment for threatening public servant.
+IPC_153,Wantonly giving provocation with intent to cause riot.
+IPC_153A,Promoting enmity between different groups on grounds of religion race place of birth residence language etc.
+IPC_153AA,Commits offence to promote disharmony on communal grounds.
+IPC_153B,Punishment for imputation on national leaders with intent to excite disaffection.
+IPC_154,Punishment for assaulting public servant to prevent duty.
+IPC_155,Punishment for disturbing public peace.
+IPC_156,Punishment for failure to assist public servant.
+IPC_157,Punishment for not providing information to public servant.
+IPC_158,Punishment for harbouring offenders.
+IPC_159,Punishment for concealment of design to commit offence.
+IPC_160,Punishment for offences relating to public servants.
+IPC_161,Punishment for refusing to take oath or affirmation when required.
+IPC_162,Punishment for obstructing public servant.
+IPC_163,Punishment for being a member of gang of dacoits.
+IPC_164,Punishment for conspiracy.
+IPC_165,Punishment for refusing to answer questions or produce documents.
+IPC_165A,Punishment for false information given to public servant.
+IPC_166,Punishment for public servant disobeying law with intent to cause injury.
+IPC_166A,Punishment for public servant neglecting duties.
+IPC_166B,Punishment for public servant corruption.
+IPC_167,Punishment for public servant framing incorrect document with intent to cause injury.
+IPC_168,Punishment for public servant framing incorrect report.
+IPC_169,Punishment for holding public servant office illegally.
+IPC_170,Punishment for personating public servant.
+IPC_171,Punishment for bribery.
+IPC_171A,Punishment for bribery of public servant.
+IPC_171B,Punishment for bribery with intent to influence public servant.
+IPC_171C,Punishment for bribery of judges.
+IPC_171D,Punishment for bribery in elections.
+IPC_171E,Punishment for bribery of officer of election.
+IPC_171F,Punishment for bribery by voter.
+IPC_171G,Punishment for bribery in nomination.
+IPC_171H,Punishment for bribery of public servant in matters relating to government contracts.
+IPC_171I,Punishment for bribery in public procurement.
+IPC_172,Punishment for knowingly giving false evidence.
+IPC_173,Punishment for fabricating false evidence.
+IPC_174,Punishment for non-attendance in obedience to summons.
+IPC_174A,Punishment for neglecting investigation of complaints by police officer.
+IPC_175,Punishment for furnishing false information.
+IPC_176,Punishment for omission to produce document.
+IPC_177,Punishment for giving false evidence.
+IPC_178,Punishment for destruction of evidence.
+IPC_179,Punishment for using false evidence.
+IPC_180,Punishment for concealing offences.
+IPC_181,Punishment for false information with intent to cause public mischief.
+IPC_182,Punishment for furnishing false information.
+IPC_183,Punishment for false statement in declaration.
+IPC_184,Punishment for obstructing public servant.
+IPC_185,Punishment for misbehaving in public place.
+IPC_186,Punishment for obstructing public servant in discharge of public functions.
+IPC_187,Punishment for harbouring offender.
+IPC_188,Punishment for disobedience to order duly promulgated by public servant.
+IPC_189,Punishment for negligent conduct with respect to explosive substances.
+IPC_190,Punishment for investigation of offences.
+IPC_191,Punishment for false evidence.
+IPC_192,Punishment for fabricating false evidence.
+IPC_193,Punishment for false evidence with intent to procure conviction.
+IPC_194,Punishment for giving false evidence in judicial proceedings.
+IPC_195,Punishment for obstruction of justice.
+IPC_195A,Punishment for causing miscarriage without consent.
+IPC_196,Punishment for offences relating to public records.
+IPC_197,Punishment for prosecution of public servant.
+IPC_198,Punishment for attempt to commit offence.
+IPC_199,Punishment for culpable homicide not amounting to murder.
+IPC_200,Punishment for murder.
+IPC_201,Punishment for causing disappearance of evidence of offence or giving false information to screen offender.
+IPC_202,Punishment for intentional omission to give information of offence.
+IPC_203,Punishment for concealing design to commit offence.
+IPC_204,Punishment for causing disappearance of evidence of offence.
+IPC_205,Punishment for causing disappearance of evidence of offence by public servant.
+IPC_206,Punishment for giving false information to public servant with intent to cause offence.
+IPC_207,Punishment for using as genuine a forged document.
+IPC_208,Punishment for causing disappearance of evidence of offence.
+IPC_209,Punishment for kidnapping for ransom.
+IPC_210,Punishment for kidnapping or abducting with intent secretly to confine.
+IPC_211,Punishment for robbery.
+IPC_212,Punishment for kidnapping or abducting with intent to compel marriage.
+IPC_213,Punishment for abduction of woman to compel her marriage.
+IPC_214,Punishment for buying or disposing of minor for prostitution.
+IPC_215,Punishment for habitual dealing in minors for immoral purposes.
+IPC_216,Punishment for causing death by negligence.
+IPC_216A,Punishment for act of negligence causing grievous hurt.
+IPC_216B,Punishment for rash driving or negligence endangering human life.
+IPC_217,Punishment for causing hurt by dangerous weapons or means.
+IPC_218,Punishment for grievous hurt by dangerous weapons or means.
+IPC_219,Punishment for voluntary hurt.
+IPC_220,Punishment for voluntary grievous hurt.
+IPC_221,Punishment for act endangering life or personal safety.
+IPC_222,Punishment for attempt to commit culpable homicide.
+IPC_223,Punishment for mischief.
+IPC_224,Punishment for mischief by fire or explosive substance.
+IPC_225,Punishment for causing mischief by poisoning water or food.
+IPC_225A,Punishment for adulteration of food or drink intended for sale.
+IPC_225B,Punishment for adulteration of drugs.
+IPC_226,Punishment for causing mischief by animal or injury to property.
+IPC_227,Punishment for intentional insult with intent to provoke breach of peace.
+IPC_228,Mischief by injury to public road bridge river or channel.
+IPC_228A,Disclosure of identity of rape victim.
+IPC_229,Culpable homicide not amounting to murder.
+IPC_229A,Punishment for certain acts causing death of animals.
+IPC_230,Punishment for causing death by negligence.
+IPC_231,Extortion by threat of injury to person or property.
+IPC_232,Punishment for kidnapping.
+IPC_233,Punishment for abduction.
+IPC_234,Punishment for kidnapping or abducting child under 10 years with intent to steal.
+IPC_235,Punishment for kidnapping or abducting woman to compel marriage.
+IPC_236,Punishment for buying minor for purposes of prostitution.
+IPC_237,Punishment for criminal intimidation of minor.
+IPC_238,Punishment for wrongful confinement.
+IPC_239,Punishment for wrongful confinement for 10+ days.
+IPC_240,Punishment for wrongful confinement to extort property or compel marriage.
+IPC_241,Punishment for wrongful confinement of minor.
+IPC_242,Punishment for wrongful confinement of woman.
+IPC_243,Punishment for wrongful confinement of public servant.
+IPC_244,Punishment for wrongful confinement to cause death or grievous hurt.
+IPC_245,Assault or criminal force to deter public servant.
+IPC_246,Punishment for using deadly weapons to endanger life.
+IPC_247,Fiery weapon or explosive substance causing danger to human life or property.
+IPC_248,Punishment for making or keeping explosive substances with intent to endanger life.
+IPC_249,Act of negligence with respect to explosive substance.
+IPC_250,Punishment for acts likely to cause danger to human life.
+IPC_251,Negligent conduct with respect to fire or explosive substance.
+IPC_252,Punishment for acts endangering human life or safety by negligence.
+IPC_253,Punishment for causing fear or alarm to public.
+IPC_254,Intentional insult with intent to provoke breach of peace.
+IPC_255,Assault or criminal force with intent to outrage modesty of a woman.
+IPC_256,Assault or criminal force to deter public servant from duty.
+IPC_257,Punishment for assaulting public servant to prevent duty.
+IPC_258,Assault or criminal force on grave provocation.
+IPC_259,Punishment for assault with intention to cause hurt.
+IPC_260,Punishment for wrongful confinement with intent to commit an offence.
+IPC_261,Punishment for acts endangering safety of persons.
+IPC_262,Punishment for negligence causing death.
+IPC_263,Assault or criminal force on person with intent to commit an offence.
+IPC_263A,Punishment for assault or criminal force with intent to outrage modesty.
+IPC_264,Assault or criminal force to obtain property.
+IPC_265,Punishment for assault or criminal force with intent to commit theft.
+IPC_266,Punishment for voluntary hurt.
+IPC_267,Punishment for act of poisoning with intent to harm.
+IPC_268,Punishment for public nuisance.
+IPC_269,Negligent act likely to spread infection of disease dangerous to life.
+IPC_270,Malignant act likely to spread infection of disease dangerous to life.
+IPC_271,Punishment for disobedience of quarantine rules.
+IPC_272,Punishment for adulteration of food or drink intended for sale.
+IPC_273,Punishment for sale of noxious food or drink.
+IPC_274,Punishment for adulteration of drugs.
+IPC_275,Punishment for adulteration of drugs intended to cause harm.
+IPC_276,Punishment for offences relating to public health.
+IPC_277,Negligent act likely to cause danger to human life or safety.
+IPC_278,Making atmosphere noxious to health.
+IPC_279,Driving vehicle rashly or negligently.
+IPC_280,Endangering human life by negligent driving of vehicle.
+IPC_281,Punishment for negligent driving of vessel.
+IPC_282,Punishment for negligent conduct with respect to fire or explosive substance.
+IPC_283,Negligent act with respect to dangerous substances.
+IPC_284,Punishment for making noise or obstruction to public.
+IPC_285,Punishment for neglect of duty with respect to public health.
+IPC_286,Punishment for negligent conduct with respect to animal or human life.
+IPC_287,Punishment for negligent conduct with respect to poisonous substances.
+IPC_288,Punishment for negligent conduct with respect to explosive substances.
+IPC_289,Punishment for endangering human life or personal safety by negligence.
+IPC_290,Punishment for public nuisance.
+IPC_291,Punishment for offences relating to intoxicating substances.
+IPC_292,Sale distribution or exhibition of obscene material.
+IPC_293,Sale distribution or exhibition of obscene material to young person.
+IPC_294,Obscene acts and songs in public.
+IPC_294A,Abuse of position for obscene communication.
+IPC_295,Injuring or defiling place of worship with intent to insult religion.
+IPC_295A,Deliberate and malicious acts intended to outrage religious feelings.
+IPC_296,Disturbing religious assembly.
+IPC_297,Disturbing place of burial or cremation.
+IPC_298,Uttering words with intent to wound religious feelings.
+IPC_299,Culpable homicide.
+IPC_29A,Amendment/correction placeholder for culpable homicide section.
+IPC_300,Murder.
+IPC_301,Punishment for abetment of suicide of child or insane person.
+IPC_302,Punishment for murder.
+IPC_303,Attempt to murder of child or insane person.
+IPC_304,Punishment for culpable homicide not amounting to murder.
+IPC_304A,Causing death by negligence.
+IPC_304B,Death of woman caused by dowry or harassment.
+IPC_305,Abetment of suicide of child or insane person.
+IPC_306,Abetment of suicide.
+IPC_307,Attempt to murder.
+IPC_308,Attempt to commit culpable homicide.
+IPC_309,Attempted suicide.
+IPC_310,Punishment for causing miscarriage without consent.
+IPC_311,Punishment for causing miscarriage with consent.
+IPC_312,Causing miscarriage.
+IPC_313,Causing miscarriage by act amounting to culpable homicide.
+IPC_314,Causing death of quick unborn child by act amounting to culpable homicide.
+IPC_315,Punishment for act endangering life or personal safety of pregnant woman.
+IPC_316,Punishment for act causing death of pregnant woman.
+IPC_317,Punishment for poisoning with intent to kill.
+IPC_318,Punishment for poisoning with intent to cause hurt.
+IPC_319,Punishment for hurt.
+IPC_320,Grievous hurt.
+IPC_321,Punishment for voluntarily causing hurt.
+IPC_322,Voluntarily causing grievous hurt.
+IPC_323,Punishment for voluntarily causing hurt.
+IPC_324,Causing hurt by dangerous weapons or means.
+IPC_325,Punishment for voluntarily causing grievous hurt.
+IPC_326,Causing grievous hurt by dangerous weapons or means.
+IPC_327,Voluntarily causing hurt to extort property or for wrongful gain.
+IPC_328,Causing hurt to extort confession or to compel restoration of property.
+IPC_329,Causing grievous hurt to extort property or to compel confession.
+IPC_330,Causing hurt to deter public servant from duty.
+IPC_331,Causing grievous hurt to deter public servant from duty.
+IPC_332,Causing hurt to public servant to prevent discharge of duty.
+IPC_333,Causing grievous hurt to public servant to prevent discharge of duty.
+IPC_334,Punishment for voluntarily causing hurt by act endangering life.
+IPC_335,Punishment for voluntarily causing grievous hurt by act endangering life.
+IPC_336,Punishment for act endangering human life or personal safety.
+IPC_337,Punishment for causing hurt by act endangering life or personal safety.
+IPC_338,Punishment for causing grievous hurt by act endangering life or personal safety.
+IPC_339,Punishment for wrongful confinement.
+IPC_340,Punishment for wrongful confinement for 10+ days.
+IPC_341,Punishment for wrongful confinement to extort property.
+IPC_342,Punishment for wrongful confinement of person.
+IPC_343,Punishment for wrongful confinement to commit an offence.
+IPC_344,Punishment for wrongful confinement of woman.
+IPC_345,Punishment for wrongful confinement of minor.
+IPC_346,Punishment for wrongful confinement for extortion of property.
+IPC_347,Punishment for wrongful confinement of person for ransom.
+IPC_348,Punishment for wrongful confinement for abduction or kidnapping.
+IPC_349,Punishment for wrongful confinement with intent to commit theft.
+IPC_350,Punishment for wrongful confinement to commit robbery or dacoity.
+IPC_351,Punishment for assault or criminal force.
+IPC_352,Punishment for assault or criminal force otherwise than on grave provocation.
+IPC_353,Punishment for assault or criminal force to deter public servant.
+IPC_354,Punishment for assault or criminal force to outrage modesty of a woman.
+IPC_354A,Sexual harassment.
+IPC_354B,Assault or use of criminal force to woman with intent to disrobe.
+IPC_354C,Voyeurism.
+IPC_354D,Stalking.
+IPC_355,Punishment for assault or criminal force.
+IPC_356,Punishment for act to public servant.
+IPC_357,Punishment for causing hurt to extort property.
+IPC_358,Punishment for wrongful confinement to extort property.
+IPC_359,Punishment for abducting or cheating minor.
+IPC_360,Punishment for kidnapping minor under 16 years.
+IPC_361,Punishment for abduction of minor.
+IPC_362,Punishment for kidnapping or abducting person.
+IPC_363,Kidnapping.
+IPC_363A,Punishment for kidnapping for ransom.
+IPC_364,Punishment for kidnapping or abducting in order to murder.
+IPC_364A,Punishment for kidnapping in order to compel marriage.
+IPC_365,Punishment for kidnapping or abducting with intent to secretly confine.
+IPC_366,Punishment for kidnapping or abducting woman to compel marriage.
+IPC_366A,Punishment for procuration of minor girl.
+IPC_366B,Punishment for importation of girl from foreign country.
+IPC_367,Punishment for kidnapping or abducting with intent to murder.
+IPC_368,Punishment for kidnapping or abducting in order to cause hurt.
+IPC_369,Punishment for kidnapping or abducting child under 10 years.
+IPC_370,Punishment for trafficking of persons.
+IPC_370A,Punishment for trafficking of persons with intent to exploit.
+IPC_371,Punishment for enforcing marriage against will.
+IPC_372,Punishment for selling minor for purposes of prostitution.
+IPC_373,Punishment for buying minor for purposes of prostitution.
+IPC_374,Punishment for causing death of pregnant woman.
+IPC_375,Rape.
+IPC_376,Punishment for rape.
+IPC_376A,Punishment for causing death or persistent vegetative state of victim during rape.
+IPC_376AB,Punishment for gang rape of minor.
+IPC_376B,Punishment for rape of pregnant woman.
+IPC_376C,Punishment for sexual intercourse by person in authority.
+IPC_376D,Punishment for gang rape.
+IPC_376DA,Punishment for gang rape with grievous injury.
+IPC_376DB,Punishment for gang rape of minor below 16 years.
+IPC_376E,Punishment for repeat offenders of rape.
+IPC_377,Unnatural offences.
+IPC_378,Theft.
+IPC_379,Punishment for theft.
+IPC_380,Theft in dwelling house.
+IPC_381,Theft by clerk or servant.
+IPC_382,Theft after preparation to cause death hurt or restraint.
+IPC_383,Extortion.
+IPC_384,Punishment for extortion.
+IPC_385,Putting person in fear of injury to extort property.
+IPC_386,Punishment for extortion by putting in fear of death or grievous hurt.
+IPC_387,Robbery.
+IPC_388,Punishment for robbery.
+IPC_389,Robbery with attempt to cause death or grievous hurt.
+IPC_390,Riot committed with intent to commit robbery.
+IPC_391,Riot or dacoity.
+IPC_392,Dacoity.
+IPC_393,Dacoity with attempt to cause death or grievous hurt.
+IPC_394,Dacoity with murder.
+IPC_395,Dacoity.
+IPC_396,Dacoity with murder or attempt to cause death.
+IPC_397,Dacoity with robbery.
+IPC_398,Riot or dacoity with attempt to cause death or grievous hurt.
+IPC_399,Culpable homicide.
+IPC_400,Punishment for criminal breach of trust.
+IPC_401,Punishment for criminal breach of trust by public servant.
+IPC_402,Punishment for criminal breach of trust by banker merchant or agent.
+IPC_403,Punishment for dishonest misappropriation of property.
+IPC_404,Punishment for dishonest misappropriation by public servant.
+IPC_405,Criminal breach of trust.
+IPC_406,Punishment for criminal breach of trust.
+IPC_407,Punishment for criminal breach of trust by servant or public servant.
+IPC_408,Punishment for criminal breach of trust by clerk or servant.
+IPC_409,Punishment for criminal breach of trust by public servant banker merchant or agent.
+IPC_410,Mischief by misappropriation or concealment of property.
+IPC_411,Punishment for receiving stolen property.
+IPC_412,Punishment for receiving property stolen in commission of dacoity.
+IPC_413,Punishment for habitual dealing in stolen property.
+IPC_414,Punishment for cheating.
+IPC_415,Cheating.
+IPC_416,Punishment for cheating by personation.
+IPC_417,Cheating.
+IPC_418,Punishment for cheating with knowledge of delivery of property.
+IPC_419,Cheating by personation.
+IPC_420,Punishment for cheating and dishonestly inducing delivery of property.
+IPC_421,Punishment for dishonestly inducing delivery of property.
+IPC_422,Punishment for dishonest or fraudulent act with intent to cause damage.
+IPC_423,Punishment for dishonest or fraudulent act causing damage.
+IPC_424,Punishment for dishonestly removing property.
+IPC_425,Mischief.
+IPC_426,Punishment for mischief.
+IPC_427,Mischief causing damage to property.
+IPC_428,Person committing mischief by killing or maiming animals.
+IPC_429,Person committing mischief by killing or maiming cattle.
+IPC_430,Mischief by fire or explosive substance with intent to destroy property.
+IPC_431,Mischief by injury to public road bridge river or channel.
+IPC_432,Mischief by injury to property used for public service.
+IPC_433,Mischief by injury to property used for public service with intent to cause alarm.
+IPC_434,Mischief by causing damage to electrical or telecommunication property.
+IPC_435,Mischief by causing damage to documents or property with intent to defraud.
+IPC_436,Mischief by fire or explosive substance endangering human life.
+IPC_437,Mischief causing damage to property by dangerous means.
+IPC_438,Protection against arrest in certain cases of anticipated arrest.
+IPC_439,Special powers of High Court to grant bail.
+IPC_440,Extortion by putting person in fear of injury.
+IPC_441,Criminal trespass.
+IPC_442,House-trespass.
+IPC_443,House-breaking.
+IPC_444,House-trespass after preparation for hurt or assault.
+IPC_445,House-breaking by night.
+IPC_446,Punishment for house-breaking by night.
+IPC_447,Criminal trespass.
+IPC_448,Punishment for criminal trespass.
+IPC_449,House-trespass in order to commit offence.
+IPC_450,House-trespass in order to commit offence punishable with death or life imprisonment.
+IPC_451,Punishment for house-trespass to commit offence.
+IPC_452,House-breaking after preparation to commit offence punishable with death or life imprisonment.
+IPC_453,House-breaking after preparation with intent to commit offence.
+IPC_454,Assault or criminal force after house-breaking.
+IPC_455,House-breaking by night with intent to commit offence punishable with death or life imprisonment.
+IPC_456,House-breaking by night with intent to commit other offence.
+IPC_457,House-breaking by night to commit any offence.
+IPC_458,House-breaking by night to commit robbery.
+IPC_459,House-breaking by night to commit dacoity.
+IPC_460,All persons jointly concerned in house-breaking by night.
+IPC_461,Punishment for lurking house-trespass.
+IPC_462,Receiving property stolen in commission of dacoity.
+IPC_463,Forgery.
+IPC_464,Punishment for forgery.
+IPC_465,Punishment for forgery of valuable security or will.
+IPC_466,Punishment for forgery of documents other than valuable security or will.
+IPC_467,Forgery of valuable security will or authority.
+IPC_468,Forgery for purpose of cheating.
+IPC_469,Forgery with intent to harm reputation.
+IPC_470,Forgery of documents for use in legal proceedings.
+IPC_471,Using forged document as genuine.
+IPC_472,Using as genuine a forged document not intended to harm reputation.
+IPC_473,Making or possessing forged document for cheating.
+IPC_474,Having possession of document forged for cheating.
+IPC_475,Forgery of government documents or currency.
+IPC_476,Forgery of certain documents for fraud.
+IPC_477,Punishment for possession of forged documents.
+IPC_477A,Punishment for possession of document with intent to commit forgery.
+IPC_478,Forgery of certificate public or private.
+IPC_479,Forgery of seal or mark of authority.
+IPC_480,Forgery of valuable security.
+IPC_481,Forgery of will.
+IPC_482,Forgery of authority of public servant.
+IPC_483,Forgery of electronic record.
+IPC_484,Counterfeiting currency or government stamp.
+IPC_485,Counterfeiting currency or valuable security.
+IPC_486,Using counterfeit currency or valuable security.
+IPC_487,Using counterfeit coin or currency.
+IPC_488,Punishment for cheating using false documents.
+IPC_489,Punishment for counterfeiting currency.
+IPC_489A,Counterfeiting Indian currency.
+IPC_489B,Punishment for possession of counterfeit currency.
+IPC_489C,Punishment for possession of counterfeit currency with intent to defraud.
+IPC_489D,Punishment for cheating using counterfeit currency.
+IPC_489E,Punishment for financing terrorism using counterfeit currency.
+IPC_490,Criminal intimidation by threats of injury to property or person.
+IPC_491,Criminal intimidation by threats to cause death or grievous hurt.
+IPC_492,Receiving stolen property.
+IPC_493,Receiving stolen property with knowledge.
+IPC_494,Marrying again during subsistence of earlier marriage.
+IPC_495,Punishment for marrying again during subsistence of earlier marriage.
+IPC_496,Punishment for adultery.
+IPC_497,Adultery.
+IPC_498,Enticing or taking away or detaining married woman with intent to cause her to commit adultery.
+IPC_498A,Husband or relative of husband of a woman subjecting her to cruelty.
+IPC_499,Defamation.
+IPC_500,Punishment for defamation.
+IPC_501,Punishment for printing or engraving matter known to be defamatory.
+IPC_502,Punishment for sale of printed or engraved matter known to be defamatory.
+IPC_503,Criminal intimidation.
+IPC_504,Intentional insult with intent to provoke breach of peace.
+IPC_505,Punishment for statements conducing to public mischief.
+IPC_506,Punishment for criminal intimidation.
+IPC_507,Punishment for criminal intimidation by anonymous communication.
+IPC_508,Punishment for criminal intimidation to deter public servant.
+IPC_509,Punishment for word gesture or act intended to insult modesty of a woman.
+IPC_510,Punishment for abetment of offence.
+IPC_511,Punishment for attempt to commit offence punishable with death or imprisonment.
